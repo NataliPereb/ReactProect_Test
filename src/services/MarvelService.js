@@ -14,7 +14,7 @@ export class MarvelCervice {
 
     getAllCharacters = async () => {
         const res = await this.getResource(
-            `/characters?limit=20&${this._apiKey}`,
+            `/characters?limit=9&offset=9&${this._apiKey}`,
         );
         return res.data.results.map(this._transformChar);
     };
